@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Plaza Restaurant &amp; Bar am Postplatz</title>
+    <style>
+        body {
+            background: #0F0F0E;
+            color: white;
+            font-family: -apple-system, BlinkMacSystemFont, 'Inter', 'SF Pro Display', Helvetica, Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            max-width: 430px;
+            margin-left: auto;
+            margin-right: auto;
+            box-sizing: border-box;
+        }
+        #header, .hero-card, .info-cards, .about-card, .social-links {
+            background: rgba(255, 255, 255, 0.04);
+            border-radius: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.07);
+            padding: 20px;
+            margin-bottom: 20px;
+            animation: fadeIn 1s ease-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        #header {
+            display: flex;
+            align-items: center;
+        }
+        .avatar {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 40px;
+            height: 40px;
+            background: #C8FF00;
+            color: #0F0F0E;
+            border-radius: 50%;
+            margin-right: 15px;
+            font-weight: bold;
+        }
+        .badge {
+            background: rgba(255, 255, 255, 0.1);
+            color: rgba(255, 255, 255, 0.5);
+            padding: 5px 10px;
+            border-radius: 12px;
+            margin-left: auto;
+        }
+        .hero-card h1 {
+            margin: 0;
+            font-size: 28px;
+            text-align: center;
+            box-shadow: 0 0 80px rgba(200, 255, 0, 0.1);
+        }
+        .cta-buttons {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 20px;
+        }
+        .cta-buttons a {
+            display: inline-block;
+            padding: 10px 20px;
+            border-radius: 14px;
+            text-decoration: none;
+            text-align: center;
+            flex: 1;
+            margin: 0 5px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        .cta-buttons a.primary {
+            background: #C8FF00;
+            color: #0F0F0E;
+        }
+        .cta-buttons a.secondary {
+            background: rgba(255, 255, 255, 0.1);
+            color: rgba(255, 255, 255, 0.5);
+        }
+        .cta-buttons a:hover {
+            opacity: 0.8;
+        }
+        .info-cards {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 10px;
+        }
+        .info-card {
+            position: relative;
+        }
+        .info-card a {
+            color: #C8FF00;
+            text-decoration: none;
+        }
+        .about-card {
+            color: rgba(255, 255, 255, 0.5);
+        }
+        .social-links a {
+            display: inline-block;
+            padding: 8px 16px;
+            border-radius: 12px;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            color: #C8FF00;
+            text-decoration: none;
+            margin: 0 5px;
+            text-align: center;
+        }
+        footer {
+            color: rgba(255, 255, 255, 0.5);
+            text-align: center;
+            font-size: 12px;
+        }
+    </style>
+</head>
+<body>
+    <header id="header">
+        <div class="avatar">P</div>
+        <h2>Plaza Restaurant &amp; Bar</h2>
+        <div class="badge">Undefined</div>
+    </header>
+    
+    <section class="hero-card">
+        <h1>Welcome to Our Locale at Postplatz</h1>
+        <p style="text-align:center; color: rgba(255, 255, 255, 0.5);">Discover our unique blend of taste and ambiance in Zug.</p>
+    </section>
+
+    <div class="cta-buttons">
+        <a href="#" class="primary" target="_blank" rel="noopener">Reserve Now</a>
+        <a href="#" class="secondary" target="_blank" rel="noopener">Discover Menu</a>
+    </div>
+
+    <section class="info-cards">
+        <div class="info-card">
+            <p>📍 <a href="https://maps.google.com/" target="_blank" rel="noopener">Address on Google Maps</a></p>
+        </div>
+        <div class="info-card">
+            <p>🕒 Business Hours: Mon-Fri 9am - 10pm</p>
+        </div>
+        <div class="info-card">
+            <p>📞 Phone: <a href="tel:+1234567890" target="_blank" rel="noopener">+1234567890</a><br>📧 Email: <a href="mailto:info@plazazug.ch" target="_blank" rel="noopener">info@plazazug.ch</a></p>
+        </div>
+    </section>
+
+    <section class="about-card">
+        <p>At the Plaza Restaurant &amp; Bar, we're committed to providing delightful culinary experiences coupled with exceptional service. Join us for a memorable dining adventure.</p>
+    </section>
+
+    <section class="social-links">
+        <a href="https://facebook.com" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a>
+    </section>
+
+    <footer>
+        Powered by DigitalFrame
+    </footer>
+</body>
+</html>
